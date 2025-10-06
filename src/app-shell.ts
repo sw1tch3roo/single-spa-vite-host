@@ -5,16 +5,38 @@ import {
   constructLayoutEngine
 } from 'single-spa-layout'
 
-const routes = constructRoutes(document.querySelector('#single-spa-layout')!)
+const routes = constructRoutes({
+  routes: [
+    {
+      type: 'route',
+      path: 'tickets',
+      routes: [
+        {
+          type: 'application',
+          name: '@organization/react-app',
+          props: { basename: '/tickets' }
+        }
+      ],
+      default: false
+    }
+  ]
+})
 
 const applications = constructApplications({
   routes,
-  loadApp: ({ name }) =>
-    import(
-      /* @vite-ignore */
-      // @ts-ignore
-      name
-    )
+  loadApp: async ({ name }) => {
+    try {
+      return await import(/* @vite-ignore */ name as string)
+    } catch (e) {
+      console.error(`Failed to upload ${name}`, e)
+
+      return {
+        bootstrap: () => Promise.resolve(),
+        mount: () => Promise.resolve(),
+        unmount: () => Promise.resolve()
+      }
+    }
+  }
 })
 
 const layoutEngine = constructLayoutEngine({ routes, applications })

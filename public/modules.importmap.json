@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "@organization/react-app": "http://localhost:3001/src/react-app.tsx"
+  }
+}

@@ -3,7 +3,6 @@ import react from 'eslint-plugin-react'
 import typescriptEslint from '@typescript-eslint/eslint-plugin'
 import reactHooks from 'eslint-plugin-react-hooks'
 import _import from 'eslint-plugin-import'
-import fp from 'eslint-plugin-fp'
 import ramda from 'eslint-plugin-ramda'
 import jsdoc from 'eslint-plugin-jsdoc'
 import globals from 'globals'
@@ -57,7 +56,6 @@ export default [
       '@typescript-eslint': fixupPluginRules(typescriptEslint),
       'react-hooks': fixupPluginRules(reactHooks),
       import: fixupPluginRules(_import),
-      fp: fixupPluginRules(fp),
       ramda: fixupPluginRules(ramda),
       jsdoc
     },

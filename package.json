@@ -18,7 +18,7 @@
     "format-all": "prettier --write .",
     "format": "prettier --write",
     "test-all": "pnpm check-format && pnpm check-lint && pnpm check-types",
-    "prepare": "husky || true"
+    "prepare": "husky"
   },
   "devDependencies": {
     "@eslint/compat": "^1.1.0",
@@ -33,7 +33,6 @@
     "eslint-config-prettier": "^9.1.0",
     "eslint-import-resolver-typescript": "^3.6.1",
     "eslint-plugin-boundaries": "^4.2.1",
-    "eslint-plugin-fp": "^2.3.0",
     "eslint-plugin-import": "^2.29.1",
     "eslint-plugin-jsdoc": "^48.2.12",
     "eslint-plugin-ramda": "^2.5.1",
@@ -43,20 +42,11 @@
     "husky": "^9.0.11",
     "lint-staged": "^15.2.7",
     "prettier": "^3.3.2",
-    "single-spa": "^6.0.1",
-    "single-spa-layout": "^2.2.0",
+    "single-spa": "^6.0.3",
+    "single-spa-layout": "^3.0.0",
     "typescript": "^5.4.5",
-    "vite": "^5.3.1",
-    "vite-plugin-dynamic-import": "^1.5.0",
-    "vite-plugin-ejs": "^1.7.0",
-    "vite-plugin-pwa": "^0.20.0",
-    "workbox-cacheable-response": "^7.1.0",
-    "workbox-core": "^7.1.0",
-    "workbox-expiration": "^7.1.0",
-    "workbox-precaching": "^7.1.0",
-    "workbox-routing": "^7.1.0",
-    "workbox-strategies": "^7.1.0",
-    "workbox-window": "^7.1.0"
-  },
-  "packageManager": "pnpm@9.0.0+sha256.bdfc9a7b372b5c462176993e586492603e20da5864d2f8881edc2462482c76fa"
+    "vite": "^7.1.9",
+    "vite-plugin-dynamic-import": "^1.6.0",
+    "vite-plugin-ejs": "^1.7.0"
+  }
 }
